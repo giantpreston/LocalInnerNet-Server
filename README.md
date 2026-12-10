@@ -49,3 +49,6 @@ This project is created as a Proof-of-Concept (PoC) and reimplementation of the 
 ## Stability
 
 The project is tested entirely locally, and therefore might not check for any quirks or bugs that could occur in real online play. I do not plan on maintaining this repository, so if you find any bugs or issues, fix them via pull requests yourself (NOT issues!), and I'll merge any important ones.
+
+
+This is free software released into the public domain. You may do whatever you wish with it. [Read more](LICENSE)
